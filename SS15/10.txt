@@ -1,0 +1,30 @@
+1. Định nghĩa
+
+Xác thực hai lớp (Two-Factor Authentication – 2FA) là một phương thức bảo mật yêu cầu người dùng cung cấp hai yếu tố xác minh để đăng nhập vào tài khoản.
+Bên cạnh mật khẩu thông thường, người dùng cần nhập thêm mã xác thực được gửi qua tin nhắn, ứng dụng xác thực, hoặc sử dụng khóa bảo mật vật lý.
+Cơ chế này giúp tăng cường bảo vệ tài khoản, ngăn kẻ xấu truy cập trái phép ngay cả khi họ biết mật khẩu.
+
+2. Ba lợi ích khi bật 2FA
+
+Tăng cường bảo mật: Nếu mật khẩu bị lộ, kẻ gian vẫn không thể đăng nhập nếu không có mã xác thực thứ hai.
+
+Bảo vệ tài khoản cá nhân: Giảm thiểu nguy cơ mất quyền truy cập vào email, mạng xã hội hoặc tài khoản tài chính.
+
+Tăng độ tin cậy khi giao dịch: Người dùng yên tâm hơn khi thực hiện các hoạt động quan trọng như mua sắm, thanh toán hoặc quản lý dữ liệu trực tuyến.
+
+3. Các bước bật 2FA trên Gmail
+
+Bước 1: Đăng nhập vào tài khoản Gmail, chọn “Quản lý tài khoản Google” (Google Account).
+
+Bước 2: Trong thanh bên trái, chọn “Bảo mật” (Security).
+
+Bước 3: Cuộn xuống phần “Xác minh 2 bước” (2-Step Verification) và nhấn “Bắt đầu” (Get Started).
+
+Bước 4: Xác minh lại mật khẩu, sau đó chọn phương thức nhận mã (SMS, cuộc gọi, hoặc ứng dụng Google Authenticator).
+
+Bước 5: Kích hoạt xong, mỗi khi đăng nhập từ thiết bị lạ, Gmail sẽ yêu cầu mã xác thực để đảm bảo tài khoản an toàn.
+
+4. Kết luận
+
+Xác thực hai lớp là lớp phòng thủ hiệu quả giúp bảo vệ danh tính và dữ liệu cá nhân.
+Người dùng nên bật 2FA trên mọi tài khoản quan trọng để tránh bị chiếm quyền hoặc rò rỉ thông tin.

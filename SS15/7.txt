@@ -1,0 +1,29 @@
+1. Tình huống giả định
+
+Bạn nhận được đường link sau trong email:
+
+https://bit.ly/3xyzABC
+
+2. Cách kiểm tra link rút gọn mà không nhấn trực tiếp
+
+Nếu muốn kiểm tra link rút gọn mà không cần nhấn trực tiếp, bạn có thể sử dụng các công cụ mở rộng (unshorten) để xem đường dẫn thật phía sau.
+Ngoài ra, có thể mở link trong chế độ ẩn danh hoặc dán vào công cụ quét virus trực tuyến để đảm bảo an toàn trước khi truy cập.
+
+3. Ba công cụ hoặc cách thức kiểm tra link rút gọn
+
+CheckShortURL (https://checkshorturl.com/
+) – Cho phép xem địa chỉ gốc của liên kết rút gọn và hiển thị trang đích thật.
+
+Unshorten.me (https://unshorten.me/
+) – Hiển thị trang đích thật kèm cảnh báo nếu trang có rủi ro bảo mật.
+
+VirusTotal (https://www.virustotal.com/
+) – Phân tích độ an toàn của liên kết, phát hiện mã độc hoặc trang giả mạo.
+
+Di chuột (hover) lên liên kết để xem URL thật hiển thị ở góc dưới trình duyệt, không cần nhấp chuột.
+
+4. Vì sao link rút gọn thường được dùng trong lừa đảo
+
+Liên kết rút gọn che giấu địa chỉ thật của trang web, khiến người dùng không biết mình sẽ truy cập vào đâu.
+Tin tặc thường lợi dụng điều này để gửi link giả mạo ngân hàng, mạng xã hội hoặc trang đăng nhập, nhằm đánh cắp thông tin cá nhân hoặc tài khoản.
+Ngoài ra, link rút gọn giúp dễ chia sẻ qua email hoặc mạng xã hội mà không gây nghi ngờ ban đầu.

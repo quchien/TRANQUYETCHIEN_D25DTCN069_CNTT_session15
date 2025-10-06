@@ -1,0 +1,125 @@
+1. Tình huống giả định — Các hiện tượng xuất hiện
+
+Máy chạy chậm bất thường, quạt kêu to.
+
+Xuất hiện nhiều cửa sổ quảng cáo lạ (pop-up).
+
+Các file trong máy bị đổi tên sang đuôi .locked.
+
+Trình duyệt tự động mở tab lạ khi khởi động.
+
+2. Ba (ít nhất) loại phần mềm độc hại tương ứng
+
+Ransomware
+
+Giải thích ngắn: Ransomware mã hóa tệp và thường đổi đuôi file (ví dụ .locked), sau đó yêu cầu tiền chuộc để giải mã.
+
+Tương ứng với dấu hiệu: các file bị đổi tên sang đuôi .locked.
+
+Adware / PUP (Potentially Unwanted Program)
+
+Giải thích ngắn: Adware hiển thị quảng cáo không mong muốn, pop-up, redirect trình duyệt; nhiều khi đi kèm cài đặt ẩn.
+
+Tương ứng với dấu hiệu: xuất hiện nhiều cửa sổ quảng cáo lạ; trình duyệt tự mở tab quảng cáo.
+
+Cryptominer hoặc Trojan (Backdoor / Botnet)
+
+Giải thích ngắn: Cryptominer dùng CPU/GPU để đào tiền ảo khiến máy chạy chậm, quạt kêu to; Trojan/backdoor có thể mở các kết nối từ xa, tải thêm mã độc, tự động mở tab hoặc điều khiển trình duyệt.
+
+Tương ứng với dấu hiệu: máy chạy chậm, quạt kêu to; trình duyệt hoạt động bất thường.
+
+Ngoài ra có thể có spyware (thu thập thông tin) hoặc browser hijacker (chiếm quyền trình duyệt) — chúng thường đi kèm với các dấu hiệu trên.
+
+3. Xử lý ngay khi phát hiện (thứ tự ưu tiên — làm ngay)
+
+Quan trọng: Hành động càng nhanh và đúng càng giảm nguy cơ mất dữ liệu. Làm theo thứ tự dưới đây.
+
+A. Ngắt kết nối mạng
+
+Ngắt Wi-Fi hoặc rút cáp mạng ngay — mục đích: ngăn mã độc giao tiếp với máy chủ điều khiển hoặc tải thêm payload.
+
+Nếu máy kết nối qua Ethernet, rút dây; với Wi-Fi, tắt Wi-Fi hoặc bật chế độ máy bay.
+
+B. Ngưng tiến trình khả nghi
+
+Mở Task Manager (Ctrl+Shift+Esc) → tìm tiến trình dùng CPU/RAM nhiều bất thường.
+
+Kết thúc tiến trình khả nghi (End task) — lưu ý: nếu là tiến trình hệ thống thì không tắt.
+
+C. Không tương tác với thông báo tống tiền / không trả tiền chuộc ngay
+
+Nếu thấy yêu cầu trả tiền chuộc (ransom), không trả tiền ngay — trả tiền không bảo đảm lấy lại dữ liệu và khuyến khích tội phạm.
+
+Ghi lại thông tin yêu cầu (screenshot) để phục vụ điều tra.
+
+D. Dùng công cụ quét an toàn (offline nếu có thể)
+
+Khởi động Windows Defender Offline hoặc sử dụng USB boot chứa công cụ diệt virus (ví dụ Rescue USB của nhà cung cấp AV) để quét trước khi vào Windows.
+
+Nếu không có, bật Safe Mode (Windows) rồi chạy quét với:
+
+Windows Defender / Microsoft Defender Offline
+
+Malwarebytes (Full scan)
+
+Một vài AV khác (khi cần)
+
+Quét kỹ toàn bộ ổ đĩa; cách quét offline giảm nguy cơ mã độc hoạt động lúc quét.
+
+E. Cách ly dữ liệu quan trọng
+
+Nếu có thể, sao chép (nhưng không mở) các dữ liệu quan trọng sang ổ đĩa ngoài chỉ để lưu trữ (không restore ngay). Tuy nhiên, nếu nghi là ransomware đã mã hóa, sao chép file mã hóa cũng sẽ giữ nguyên tình trạng mã hóa — lưu trữ để phân tích hoặc phục hồi sau này.
+
+Ngắt toàn bộ ổ đĩa mạng hoặc cloud khỏi máy bị nhiễm để tránh lây lan.
+
+F. Khôi phục & phục hồi
+
+Kiểm tra bản backup gần nhất (ngoài máy, không gắn trực tiếp khi máy đang nhiễm). Nếu có backup sạch, cân nhắc khôi phục sau khi đã đảm bảo môi trường an toàn.
+
+Nếu không có backup và file bị mã hóa bởi ransomware, tìm biện pháp chuyên môn: tra cứu tên ransomware (thông tin trên màn hình tống tiền) và kiểm tra các bộ giải mã (như từ No More Ransom) — nhưng không kỳ vọng luôn có giải pháp.
+
+G. Nếu nghi ngờ xâm phạm tài khoản
+
+Đổi mật khẩu các tài khoản quan trọng (sử dụng máy khác an toàn): email, ngân hàng, Mạng xã hội.
+
+Bật xác thực hai lớp (2FA) cho các dịch vụ quan trọng.
+
+H. Gọi hỗ trợ chuyên nghiệp & báo cáo
+
+Nếu máy công ty / dữ liệu nhạy cảm, báo cho bộ phận IT ngay.
+
+Có thể cần chuyên gia forensics nếu vụ việc nghiêm trọng.
+
+Báo cơ quan chức năng hoặc dịch vụ phòng chống tội phạm mạng nếu cần.
+
+4. Hướng xử lý cụ thể với dấu hiệu đã nêu
+
+Cửa sổ quảng cáo lạ / tab tự mở: quét adware bằng Malwarebytes; kiểm tra tiện ích mở rộng (extensions) trình duyệt và gỡ extension lạ; reset/restore trình duyệt về mặc định.
+
+Máy chạy chậm, quạt kêu to: kiểm tra Task Manager, tìm tiến trình cryptominer (chiếm CPU/GPU cao). Quét full hệ thống, tắt tiến trình, ngắt mạng.
+
+File đổi đuôi .locked: rất giống ransomware — ngắt mạng, không khởi chạy các file bị mã hóa, lưu giữ bản sao mã hóa, tìm tên ransomware, tham khảo nguồn tin và bộ giải mã (No More Ransom), và khôi phục từ backup nếu có.
+
+Nếu nghi backdoor / bot: cách ly máy, quét bằng nhiều AV, kiểm tra kết nối mạng bất thường, thay đổi mật khẩu trên máy khác.
+
+5. Phòng ngừa (đề xuất) — để tránh lặp lại
+
+Sao lưu định kỳ (offline + offsite): giữ ít nhất một bản backup rời (offline) và một bản cloud có phiên bản hóa.
+
+Cập nhật hệ điều hành & phần mềm: vá lỗ hổng kịp thời.
+
+Dùng phần mềm diệt virus / EDR uy tín và bật quét tự động.
+
+Cẩn trọng với email & file đính kèm: không mở file hoặc link từ nguồn không rõ; xác minh trước khi tải.
+
+Quyền người dùng hạn chế: không dùng tài khoản admin cho việc lướt web hàng ngày.
+
+Đào tạo nhận thức an ninh cho bản thân và (nếu là doanh nghiệp) nhân viên.
+
+6. Ghi chú cuối
+
+Trong nhiều trường hợp liên quan ransomware, khả năng phục hồi hoàn toàn phụ thuộc vào việc có backup sạch hay không và có tồn tại giải mã cho biến thể ransomware hay không.
+
+Hãy luôn ưu tiên ngắt kết nối mạng và sao lưu dữ liệu quan trọng trước khi thử các thao tác rủi ro.
+
+Nếu bạn muốn, mình có thể soạn nội dung này theo mẫu Word với định dạng sẵn để bạn sao chép vào file; mình sẽ đưa nội dung thô để bạn dán vào Word.

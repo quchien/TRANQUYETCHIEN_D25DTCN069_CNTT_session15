@@ -1,0 +1,29 @@
+1. Bài đăng giả định
+
+“Hôm nay sinh nhật mình, 08/09/2002. Ai tặng quà thì tới số nhà 123, đường Lê Lợi nhé.”
+
+2. Các thông tin nhạy cảm bị lộ
+
+Trong bài đăng trên, có ít nhất 3 thông tin nhạy cảm đã bị lộ:
+
+Ngày sinh (08/09/2002) – có thể bị lợi dụng để xác minh danh tính khi khôi phục tài khoản hoặc mở tài khoản giả mạo.
+
+Địa chỉ nhà (số 123, đường Lê Lợi) – tiết lộ vị trí sinh sống, dễ bị theo dõi hoặc lừa đảo trực tiếp.
+
+Thông tin cá nhân khác (tên thật, thói quen chia sẻ công khai) – giúp kẻ xấu thu thập thêm dữ liệu để mạo danh.
+
+3. Cách tin tặc có thể lợi dụng thông tin này
+
+Dùng ngày sinh và tên thật để đoán mật khẩu hoặc trả lời câu hỏi bảo mật.
+
+Lợi dụng địa chỉ nhà để gửi thư rác, giả danh tặng quà, hoặc thực hiện hành vi lừa đảo trực tiếp.
+
+Kết hợp nhiều dữ liệu để tạo hồ sơ giả mạo, chiếm đoạt tài khoản mạng xã hội hoặc tài khoản ngân hàng.
+
+4. Ba cách bảo mật thông tin cá nhân khi dùng mạng xã hội
+
+Không đăng công khai thông tin cá nhân như ngày sinh, địa chỉ, số điện thoại hoặc giấy tờ tùy thân.
+
+Thiết lập quyền riêng tư – chỉ cho phép bạn bè hoặc người quen xem các bài viết, hình ảnh cá nhân.
+
+Sử dụng mật khẩu mạnh và xác thực hai lớp (2FA) để tăng cường bảo mật và tránh bị chiếm quyền truy cập.

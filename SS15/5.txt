@@ -1,0 +1,43 @@
+1. Danh sách các địa chỉ website
+
+https://www.vietcombank.com.vn
+
+http://secure-vietcombank-login.com
+
+https://facebook.com
+
+http://free-gift-now.info
+
+2. Phân loại và giải thích
+✅ Trang web an toàn
+
+1. https://www.vietcombank.com.vn
+
+Lý do 1: Sử dụng giao thức HTTPS, có chứng chỉ bảo mật, giúp mã hóa dữ liệu khi truyền.
+
+Lý do 2: Tên miền chính thức, đúng với tên tổ chức “Vietcombank” và có đuôi “.com.vn”, được quản lý tại Việt Nam.
+
+2. https://facebook.com
+
+Lý do 1: Là tên miền chính thức của mạng xã hội Facebook, thuộc công ty Meta đã được xác thực.
+
+Lý do 2: Sử dụng HTTPS giúp đảm bảo an toàn khi đăng nhập, chia sẻ dữ liệu cá nhân và có chứng chỉ bảo mật hợp lệ.
+
+⚠️ Trang web không an toàn
+
+3. http://secure-vietcombank-login.com
+
+Lý do 1: Dù có chứa từ “secure” và “vietcombank” nhưng không phải tên miền chính thức — đây là dấu hiệu của trang giả mạo (phishing).
+
+Lý do 2: Dùng giao thức HTTP, không mã hóa dữ liệu, dễ bị đánh cắp thông tin khi nhập tài khoản hoặc mật khẩu.
+
+4. http://free-gift-now.info
+
+Lý do 1: Tên miền có dạng quảng cáo quà tặng (“free gift”), thường được dùng cho các trang lừa đảo hoặc chứa mã độc.
+
+Lý do 2: Không sử dụng HTTPS, thiếu chứng chỉ bảo mật, và không rõ tổ chức đứng sau tên miền.
+
+3. Kết luận
+
+Khi truy cập Internet, người dùng nên kiểm tra giao thức HTTPS, đúng tên miền chính thức, và tránh các trang có nội dung mạo danh, khuyến mãi quá tốt.
+Điều này giúp bảo vệ tài khoản, dữ liệu cá nhân và tránh các nguy cơ lừa đảo trực tuyến.

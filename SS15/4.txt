@@ -1,0 +1,28 @@
+1. Giới thiệu
+
+Mật khẩu mạnh cần có độ dài tối thiểu 12 ký tự và bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt.
+Dưới đây là hai ví dụ về cách tạo mật khẩu vừa mạnh vừa dễ nhớ, kèm theo cách hình thành và giải thích cụ thể.
+
+2. Ví dụ 1: Mật khẩu – T0iY3u$HaNoi!
+
+Cách nghĩ ra mật khẩu:
+Dựa trên câu quen thuộc “Tôi yêu Hà Nội” và thay thế một số ký tự bằng số hoặc ký hiệu đặc biệt.
+
+Cụ thể:
+“Tôi” → “T0i”, “yêu” → “Y3u”, thêm ký tự đặc biệt $ và dấu cảm thán ! để tăng độ bảo mật.
+
+Giải thích:
+Mật khẩu này có 12 ký tự, gồm chữ hoa, chữ thường, số và ký tự đặc biệt.
+Nó mạnh vì khó đoán, đồng thời dễ nhớ vì gắn với một câu quen thuộc.
+
+3. Ví dụ 2: Mật khẩu – B@nhMi#Saigon99
+
+Cách nghĩ ra mật khẩu:
+Dựa trên cụm từ gợi nhớ “Bánh mì Sài Gòn” và năm sinh hoặc số yêu thích “99”.
+
+Cụ thể:
+Thay chữ “a” bằng “@”, thêm ký tự “#” để tăng độ phức tạp.
+
+Giải thích:
+Mật khẩu này có 14 ký tự, chứa đầy đủ chữ hoa, chữ thường, số và ký tự đặc biệt.
+Nó dễ nhớ vì liên quan đến món ăn quen thuộc và mạnh nhờ cấu trúc đa dạng.
